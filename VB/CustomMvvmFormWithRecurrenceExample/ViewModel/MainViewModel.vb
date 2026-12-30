@@ -1,5 +1,6 @@
 Imports CustomMvvmFormWithRecurrenceExample.Model
 Imports DevExpress.Mvvm
+Imports DevExpress.Mvvm.DataAnnotations
 Imports System
 Imports System.Collections.ObjectModel
 
@@ -19,6 +20,7 @@ Namespace CustomMvvmFormWithRecurrenceExample
             CreateAppointments()
         End Sub
 
+        <Command>
         Public Sub InitNewAppointment()
         End Sub
 

@@ -1,5 +1,6 @@
 ﻿using CustomMvvmFormWithRecurrenceExample.Model;
 using DevExpress.Mvvm;
+using DevExpress.Mvvm.DataAnnotations;
 using System;
 using System.Collections.ObjectModel;
 
@@ -15,6 +16,7 @@ namespace CustomMvvmFormWithRecurrenceExample {
             CreateAppointments();
         }
 
+        [Command]
         public void InitNewAppointment() { }
 
         private void CreateDoctors() {
